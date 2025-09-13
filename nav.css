@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto';
+}
+
+body {
+  background: linear-gradient(to right, #FFD700, #FFA500, #FF4500);
+  color: black;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(to right, #6d6328, #866323, #ff4400c9);   background-color: #333;
+    color: #Fff;
+    box-shadow: 5px;
+    position: sticky;
+    top:0px;
+    z-index: 100;
+    border-radius: 8px;
+}
+.logos{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    transition: all 0.3s ease;
+}
+.nav-links li{
+    margin: 0 1rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #Fff;
+    font-size: 1rem;
+    padding: 1.5rem 0.5rem;
+    cursor: pointer;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+     border-radius: 15px;
+    }
+.nav-links a:hover{
+   
+    transform: translateY(-10px) scale(1.05); /* lift + zoom */
+        box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+    .menu-icon{
+        display: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color:#fff;
+        transition: transform 0.5s ease
+    }
+     .menu-icon :hover{
+        display: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color:#fff;
+        transition: transform 0.5s ease
+    }
+    @media (max-width: 768px){
+        .menu-links{
+            display: block;
+        }
+       .nav-links{
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right:0;
+        display: none;
+        overflow: hidden;
+        border-radius: 0 0 8px 8px;
+        background: linear-gradient(to right, #FFD700, #FFA500, #FF4500);
+    }
+     .menu-icon{
+     display: flex;
+     font-size: 20px
+    }  
+     .menu-icon:hover{
+     display: flex;
+     font-size: 20px
+     
+    }  
+}
